@@ -1,0 +1,30 @@
+name: flutter_memories
+description: "A premium 3D responsive memory ledger for NITW Internship Memories, running on Android, iOS, and Web."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  google_fonts: ^6.2.1
+  font_awesome_flutter: ^10.7.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Asset declarations if the user wants to load local JPGs
+  assets:
+    # Adding placeholders in assets if they exist, but fallback handles it gracefully
+    - assets/
+    # - friends1.jpg
+    # - nature1.jpg
+    # - cermony1.jpg
